@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-pulumi:
+    build: ..
+    image: dcentral-pulumi:latest
+    container_name: dcentral-pulumi-standalone
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
